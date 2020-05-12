@@ -1,10 +1,8 @@
-# Modifying the Website Format
-
 So you want to be a website developer eh? You came to the right place. We will outline some of the basic information you need to make structural changes to the website pages.
 
 ## Editing the homepage
 
-The homepage is comprised of menus found at `config/_default/menus.toml` and widgets at `content/home/`. In `menus.toml`, a trailing `/` in the `url = ` field creates a new page for it while a leading `#` links the widget in `content/home/` with the same name, so clicking that menu option just scrolls you down to where that widget is located on the homepage. If a `/` is used, the `_index.md` file in the corresponding directory is guide to designing that page.
+The homepage is comprised of menus found at `config/_default/menus.toml` and widgets at `content/home/`. In `menus.toml`, a trailing `/` in the `url = ` field creates a new page for it while a leading `#` links the widget in `content/home/` with the same name, so clicking that menu option just scrolls you down to where that widget is located on the homepage. If a `/` is used, the `_index.md` file in the corresponding directory is a guide to designing that page.
 
 The widgets in `content/home/` are simply the markdown files located in the folder. You can simply add new widgets by creating a new markdown file in that folder and making it visible (a setting in the `.md` file). There are a bunch examples there already that are not visible and all of the widgets to choose from can be found in `layouts/partials/widgets/` with the corresponding `.html` file extension. Note that the `content/people/` directory created a new widget page to filter groups of people simply by adding an `index.md` file to the folder.
 
