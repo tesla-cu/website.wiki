@@ -1,7 +1,3 @@
-# Adding New Content
-
-New to the lab? Just published an article? Congratulations! You probably want to show off to all your friends right? You came to the right place.
-
 Go under `content/` and start adding! The key thing that you should be aware of is that much of the source code is based on patterns, so don't go deviating from the norm. Here are a brief set of instructions on how to add a few key items:
 - **People:** go to `content/authors/`, copy a folder of a person (`cp -r old_author new_author` should do the trick), change the new folder name and modify the content inside the new folder
 - **TESLa Publications:** go to `content/publication/`, copy a folder of a publication, change the new folder name and modify the content inside the new folder
@@ -12,4 +8,3 @@ A more complete set of conventions **you should follow** are in the files:
 - FILE
 
 Feel free to use these as a basis as well.
-
