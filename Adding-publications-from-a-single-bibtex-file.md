@@ -10,8 +10,13 @@ pip3 install -U academic
 academic import --bibtex my_publications.bib
 ```
 
-Publications usually use the author's name with middle name initials ("John A. Smith"). To have a correct link to the author's personal page the name in publication's index.md file must contain only name and surname ("John Smith") or be a username (john_smith). To remove middle name initials from all index.md files in /content/publication/ folder you can run provided python script:
+Publications use the full author's name ("John A. Smith" or "John Smith"). To have a correct link to the author's personal page the name in publication's index.md file must be a username (john_smith). To change authors' manes in all index.md files in /content/publication/ folder you can run provided python script:
 ```
-cd publication/
-python3 ./fix_middle_initials.py
+cd content/
+python3 ./fix_usernames.py
 ```
+If you want your publication to be linked to a project you need to go to publication's index.md file and add the line 
+```
+projects = [project_name1, project_name2]
+```
+Notice that project_name is the name of project folder in content/projects/.
