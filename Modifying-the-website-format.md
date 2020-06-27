@@ -8,5 +8,5 @@ The widgets in `content/home/` are simply the markdown files located in the fold
 
 ## Modifying source code
 
-Modifying the source code is a good way to adjust and manipulate pages slightly. We did this with the author's homepages to include personal publications. This code is found in `layouts/` and the corresponding folder name. To be honest, you are just going to need to play with the codes from here to really understand how they work (i.e., delete some things and see how the website is updated). One useful place to understand html templating, which is basically the "code" that extracts website content, visit https://gohugo.io/functions/ for a detailed list of the functions you have available.
+Modifying the source code is a good way to adjust and manipulate pages slightly. We did this with the author's homepages to include personal publications. This code is found in `layouts/` and the corresponding folder name. To be honest, you are just going to need to play with the codes from here to really understand how they work (i.e., delete some things and see how the website is updated). One useful place to understand html templating, which is basically the "code" that extracts website content, is https://gohugo.io/functions/ for a detailed list of the functions you have available.
 
