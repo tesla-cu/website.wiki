@@ -6,7 +6,7 @@ The purpose of this Wiki is to briefly describe how to add new content and modif
 
 We follow the convention of forking the repository, modifying your source code, then submitting a pull request where other members of the lab can inspect your new content. Check [Configuring your Github account](Configuring-your-Github-account) wiki page to help you with this procedure.
 
-After you cloned the forked repository to your computer, you can follow steps on [Building the website locally](Building-the-website-locally) wiki page get the website running locally using `hugo`.
+After you cloned the forked repository to your computer, you can follow steps on [Building the website locally](Building-the-website-locally) wiki page get the website running locally using `hugo server`.
 
 Finally, the reason you are here is adding new content to the website. You can find a thorough tutorial on how to do it on [Adding new content](Adding-new-content) wiki page.
 
