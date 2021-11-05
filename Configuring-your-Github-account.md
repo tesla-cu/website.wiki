@@ -14,7 +14,7 @@ First, execute
 - `git add file`
 - `git commit -m "message"`
 
-Please, **do not use `add *` or `add .`**. Be cognizant of what you are adding. There can be strange files that appear and conflict with building the website. We also recommended breaking down the commits to be specific (i.e., "added buoyant jet publication" not "added stuff"). If you are adding a lot, add files in groups, and commit each group with your specific message.
+Please, **do not use `add *` or `add .`**. Be cognizant of what you are adding. There can be strange files that appear and conflict with building the website. We also recommend breaking down the commits to be specific (i.e., "added buoyant jet publication" not "added stuff"). If you are adding a lot, add files in groups, and commit each group with your specific message.
 
 ### Conflicts
 Next, we need to check that you don't conflict with your fork or the tesla-cu repo. You can/should do this before adding new code (as stated above) so conflicts _do not_ arise. Execute
